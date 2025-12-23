@@ -1,0 +1,7 @@
+.structure {
+  display: flex;
+  flex-direction: column;
+}
+.child {
+  margin-left: 10px;
+}
